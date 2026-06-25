@@ -1,0 +1,179 @@
+[
+  {
+    "ContainingType": "AccountDepartment.Controllers.AgreementController",
+    "Method": "Agreement",
+    "RelativePath": "api/agreement/list",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AccountDepartment.Controllers.AgreementController",
+    "Method": "agreementregistration",
+    "RelativePath": "api/agreement/registration",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AccountDepartment.Controllers.CategoryController",
+    "Method": "Category",
+    "RelativePath": "api/category/list",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AccountDepartment.Controllers.CategoryController",
+    "Method": "categoryregistration",
+    "RelativePath": "api/category/registration",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AccountDepartment.Controllers.ModuleController",
+    "Method": "Module",
+    "RelativePath": "api/Module/list",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AccountDepartment.Controllers.ModuleController",
+    "Method": "moduleregistration",
+    "RelativePath": "api/Module/registration",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AccountDepartment.Controllers.PaymentController",
+    "Method": "PaymentDetailsByAgreementID",
+    "RelativePath": "api/payment/DetailByAgreement",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "agreementID",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AccountDepartment.Controllers.PaymentController",
+    "Method": "PaymentList",
+    "RelativePath": "api/payment/list",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AccountDepartment.Controllers.PaymentController",
+    "Method": "paymentRegistration",
+    "RelativePath": "api/payment/registration",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AccountDepartment.Controllers.ProjectController",
+    "Method": "Project",
+    "RelativePath": "api/Project/list",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AccountDepartment.Controllers.ProjectController",
+    "Method": "projectregistration",
+    "RelativePath": "api/Project/registration",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AccountDepartment.Controllers.UserController",
+    "Method": "checkuserlogin",
+    "RelativePath": "api/User/checkuserlogin",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AccountDepartment.Controllers.UserController",
+    "Method": "userregistration",
+    "RelativePath": "api/User/registration",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AccountDepartment.Controllers.VendorController",
+    "Method": "Vendor",
+    "RelativePath": "api/Vendor/list",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AccountDepartment.Controllers.VendorController",
+    "Method": "vendorregistration",
+    "RelativePath": "api/Vendor/registration",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AccountDepartment.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[AccountDepartment.WeatherForecast, AccountDepartment, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]

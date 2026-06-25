@@ -1,0 +1,189 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Saurabh_Joshi_CMS\\source\\repos\\AccountDepartment\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{78747391-4BA4-E1C6-EA91-D19A634A39C7}|AccountDepartment\\AccountDepartment.csproj|c:\\users\\saurabh_joshi_cms\\source\\repos\\accountdepartment\\accountdepartment\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78747391-4BA4-E1C6-EA91-D19A634A39C7}|AccountDepartment\\AccountDepartment.csproj|solutionrelative:accountdepartment\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78747391-4BA4-E1C6-EA91-D19A634A39C7}|AccountDepartment\\AccountDepartment.csproj|c:\\users\\saurabh_joshi_cms\\source\\repos\\accountdepartment\\accountdepartment\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78747391-4BA4-E1C6-EA91-D19A634A39C7}|AccountDepartment\\AccountDepartment.csproj|solutionrelative:accountdepartment\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78747391-4BA4-E1C6-EA91-D19A634A39C7}|AccountDepartment\\AccountDepartment.csproj|c:\\users\\saurabh_joshi_cms\\source\\repos\\accountdepartment\\accountdepartment\\common\\dalmaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78747391-4BA4-E1C6-EA91-D19A634A39C7}|AccountDepartment\\AccountDepartment.csproj|solutionrelative:accountdepartment\\common\\dalmaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78747391-4BA4-E1C6-EA91-D19A634A39C7}|AccountDepartment\\AccountDepartment.csproj|c:\\users\\saurabh_joshi_cms\\source\\repos\\accountdepartment\\accountdepartment\\model\\mastermodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78747391-4BA4-E1C6-EA91-D19A634A39C7}|AccountDepartment\\AccountDepartment.csproj|solutionrelative:accountdepartment\\model\\mastermodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78747391-4BA4-E1C6-EA91-D19A634A39C7}|AccountDepartment\\AccountDepartment.csproj|c:\\users\\saurabh_joshi_cms\\source\\repos\\accountdepartment\\accountdepartment\\controllers\\agreementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78747391-4BA4-E1C6-EA91-D19A634A39C7}|AccountDepartment\\AccountDepartment.csproj|solutionrelative:accountdepartment\\controllers\\agreementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78747391-4BA4-E1C6-EA91-D19A634A39C7}|AccountDepartment\\AccountDepartment.csproj|c:\\users\\saurabh_joshi_cms\\source\\repos\\accountdepartment\\accountdepartment\\accountdepartment.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{78747391-4BA4-E1C6-EA91-D19A634A39C7}|AccountDepartment\\AccountDepartment.csproj|solutionrelative:accountdepartment\\accountdepartment.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78747391-4BA4-E1C6-EA91-D19A634A39C7}|AccountDepartment\\AccountDepartment.csproj|c:\\users\\saurabh_joshi_cms\\source\\repos\\accountdepartment\\accountdepartment\\controllers\\projectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78747391-4BA4-E1C6-EA91-D19A634A39C7}|AccountDepartment\\AccountDepartment.csproj|solutionrelative:accountdepartment\\controllers\\projectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78747391-4BA4-E1C6-EA91-D19A634A39C7}|AccountDepartment\\AccountDepartment.csproj|c:\\users\\saurabh_joshi_cms\\source\\repos\\accountdepartment\\accountdepartment\\controllers\\modulecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78747391-4BA4-E1C6-EA91-D19A634A39C7}|AccountDepartment\\AccountDepartment.csproj|solutionrelative:accountdepartment\\controllers\\modulecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78747391-4BA4-E1C6-EA91-D19A634A39C7}|AccountDepartment\\AccountDepartment.csproj|c:\\users\\saurabh_joshi_cms\\source\\repos\\accountdepartment\\accountdepartment\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{78747391-4BA4-E1C6-EA91-D19A634A39C7}|AccountDepartment\\AccountDepartment.csproj|solutionrelative:accountdepartment\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78747391-4BA4-E1C6-EA91-D19A634A39C7}|AccountDepartment\\AccountDepartment.csproj|c:\\users\\saurabh_joshi_cms\\source\\repos\\accountdepartment\\accountdepartment\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{78747391-4BA4-E1C6-EA91-D19A634A39C7}|AccountDepartment\\AccountDepartment.csproj|solutionrelative:accountdepartment\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PaymentController.cs",
+              "DocumentMoniker": "C:\\Users\\Saurabh_Joshi_CMS\\source\\repos\\AccountDepartment\\AccountDepartment\\Controllers\\PaymentController.cs",
+              "RelativeDocumentMoniker": "AccountDepartment\\Controllers\\PaymentController.cs",
+              "ToolTip": "C:\\Users\\Saurabh_Joshi_CMS\\source\\repos\\AccountDepartment\\AccountDepartment\\Controllers\\PaymentController.cs",
+              "RelativeToolTip": "AccountDepartment\\Controllers\\PaymentController.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAYwHoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T05:35:21.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AccountDepartment.csproj",
+              "DocumentMoniker": "C:\\Users\\Saurabh_Joshi_CMS\\source\\repos\\AccountDepartment\\AccountDepartment\\AccountDepartment.csproj",
+              "RelativeDocumentMoniker": "AccountDepartment\\AccountDepartment.csproj",
+              "ToolTip": "C:\\Users\\Saurabh_Joshi_CMS\\source\\repos\\AccountDepartment\\AccountDepartment\\AccountDepartment.csproj",
+              "RelativeToolTip": "AccountDepartment\\AccountDepartment.csproj",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-23T11:57:12.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AgreementController.cs",
+              "DocumentMoniker": "C:\\Users\\Saurabh_Joshi_CMS\\source\\repos\\AccountDepartment\\AccountDepartment\\Controllers\\AgreementController.cs",
+              "RelativeDocumentMoniker": "AccountDepartment\\Controllers\\AgreementController.cs",
+              "ToolTip": "C:\\Users\\Saurabh_Joshi_CMS\\source\\repos\\AccountDepartment\\AccountDepartment\\Controllers\\AgreementController.cs",
+              "RelativeToolTip": "AccountDepartment\\Controllers\\AgreementController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T11:29:55.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\Saurabh_Joshi_CMS\\source\\repos\\AccountDepartment\\AccountDepartment\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "AccountDepartment\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\Saurabh_Joshi_CMS\\source\\repos\\AccountDepartment\\AccountDepartment\\Controllers\\UserController.cs",
+              "RelativeToolTip": "AccountDepartment\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAhwFwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T05:55:05.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MasterModule.cs",
+              "DocumentMoniker": "C:\\Users\\Saurabh_Joshi_CMS\\source\\repos\\AccountDepartment\\AccountDepartment\\Model\\MasterModule.cs",
+              "RelativeDocumentMoniker": "AccountDepartment\\Model\\MasterModule.cs",
+              "ToolTip": "C:\\Users\\Saurabh_Joshi_CMS\\source\\repos\\AccountDepartment\\AccountDepartment\\Model\\MasterModule.cs",
+              "RelativeToolTip": "AccountDepartment\\Model\\MasterModule.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAApwF4AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T07:22:10.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DALMaster.cs",
+              "DocumentMoniker": "C:\\Users\\Saurabh_Joshi_CMS\\source\\repos\\AccountDepartment\\AccountDepartment\\Common\\DALMaster.cs",
+              "RelativeDocumentMoniker": "AccountDepartment\\Common\\DALMaster.cs",
+              "ToolTip": "C:\\Users\\Saurabh_Joshi_CMS\\source\\repos\\AccountDepartment\\AccountDepartment\\Common\\DALMaster.cs",
+              "RelativeToolTip": "AccountDepartment\\Common\\DALMaster.cs",
+              "ViewState": "AgIAAEQCAAAAAAAAAAAYwFgCAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T07:19:48.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProjectController.cs",
+              "DocumentMoniker": "C:\\Users\\Saurabh_Joshi_CMS\\source\\repos\\AccountDepartment\\AccountDepartment\\Controllers\\ProjectController.cs",
+              "RelativeDocumentMoniker": "AccountDepartment\\Controllers\\ProjectController.cs",
+              "ToolTip": "C:\\Users\\Saurabh_Joshi_CMS\\source\\repos\\AccountDepartment\\AccountDepartment\\Controllers\\ProjectController.cs",
+              "RelativeToolTip": "AccountDepartment\\Controllers\\ProjectController.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAqwGwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T05:53:25.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ModuleController.cs",
+              "DocumentMoniker": "C:\\Users\\Saurabh_Joshi_CMS\\source\\repos\\AccountDepartment\\AccountDepartment\\Controllers\\ModuleController.cs",
+              "RelativeDocumentMoniker": "AccountDepartment\\Controllers\\ModuleController.cs",
+              "ToolTip": "C:\\Users\\Saurabh_Joshi_CMS\\source\\repos\\AccountDepartment\\AccountDepartment\\Controllers\\ModuleController.cs",
+              "RelativeToolTip": "AccountDepartment\\Controllers\\ModuleController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAmwGkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T07:30:40.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Saurabh_Joshi_CMS\\source\\repos\\AccountDepartment\\AccountDepartment\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "AccountDepartment\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Saurabh_Joshi_CMS\\source\\repos\\AccountDepartment\\AccountDepartment\\Properties\\launchSettings.json",
+              "RelativeToolTip": "AccountDepartment\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-23T07:00:40.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Saurabh_Joshi_CMS\\source\\repos\\AccountDepartment\\AccountDepartment\\appsettings.json",
+              "RelativeDocumentMoniker": "AccountDepartment\\appsettings.json",
+              "ToolTip": "C:\\Users\\Saurabh_Joshi_CMS\\source\\repos\\AccountDepartment\\AccountDepartment\\appsettings.json",
+              "RelativeToolTip": "AccountDepartment\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-22T07:28:32.541Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
